@@ -319,6 +319,7 @@ The following commercial platforms cover various parts of robot fleet management
 | **[Freedom Robotics](https://freedomrobotics.ai/)** | **~$35M Valuation**<br>~$8.6M Raised | Fleet management | Device/fleet/deployment management, remote SSH, telemetry logging | Starts at **$59 / robot / month** (Standard plan for real-time telemetry, remote SSH, and alerting) | **14-day free trial** with full platform capabilities for up to 3 robots (includes video streaming and control; no credit card required). |
 | **[InOrbit](https://www.inorbit.ai/)** | **~$30M Valuation**<br>~$4M ARR *(Series A)* | RobOps | Robot operations and orchestration, incident management, automated dispatch | Starts at **$5,000 / year** (Developer Edition flat annual fee for up to 8 robots; or ~$100 / robot / month) | **Free Forever Edition**: Unlimited robots for core fleet status, health telemetry, and incident tracking (no credit card required). |
 | **[PickNik](https://picknik.ai/)** | **Bootstrapped**<br>~$5M–$10M ARR | Robot motion | ROS / MoveIt-based robotics, MoveIt Pro commercial platform, behavior trees | Starts at **$1,000 / seat / month (~$10,000 / year)** for MoveIt Pro commercial developer license | **Free Forever Plan**: Free MoveIt Pro Academic License for universities/researchers + MoveIt OSS core; **30-day free trial** for enterprise evaluation. |
+| **[PhysicalFleet](https://physicalfleet.io/)** | Private, early stage | Robot software and AI model operations | OTA updates with a health gate and rollback, ROS and model monitoring, remote access, security | **$99 / month** plus $0.50 / machine / month, $50 / additional teammate and usage | **Free plan**: up to 3 machines |
 
 
 
@@ -1378,6 +1379,22 @@ Useful for:
 
 
 
+# Robot Monitor
+
+https://github.com/PhysicalFleet/robot_monitor
+
+Zero-config health monitor and live dashboard for ROS 2 (Apache-2.0).
+
+---
+
+# Jetson Monitor
+
+https://github.com/PhysicalFleet/jetson_monitor
+
+Live dashboard and health check for NVIDIA Jetson (MIT).
+
+---
+
 # Telemetry & Data Infrastructure
 
 
@@ -1959,6 +1976,14 @@ Useful for robotics deployments where containerized device management is require
 ---
 
 
+
+# Jetson Hardening
+
+https://github.com/PhysicalFleet/jetson_hardening
+
+Audits and hardens an NVIDIA Jetson, with preview and undo (MIT).
+
+---
 
 # Simulation
 
